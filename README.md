@@ -38,11 +38,11 @@ Unlike surface-level linters that only flag syntax warnings or style issues, **V
 ### Live Forensic Audit Demo (Race Condition & Missing Validation)
 
 <p align="center">
-  <img src="./IMG_0458.jpeg" alt="Vulnerable Voucher Endpoint Input" width="31%" />
+  <img src="./IMG_0463.jpeg" alt="Vulnerable Voucher Endpoint Input" width="31%" />
   &nbsp;
-  <img src="./IMG_0459.jpeg" alt="Root-Cause Tracing Output" width="31%" />
+  <img src="./IMG_0464.jpeg" alt="Root-Cause Tracing Output" width="31%" />
   &nbsp;
-  <img src="./IMG_0460.jpeg" alt="Surgical Patch with Zod Validation" width="31%" />
+  <img src="./IMG_0465.jpeg" alt="Surgical Patch with Zod Validation" width="31%" />
 </p>
 
 | 1. Code Input (Vulnerable) | 2. Root-Cause Tracing (`[CRITICAL]`) | 3. Surgical Patch (`Production-Ready`) |
