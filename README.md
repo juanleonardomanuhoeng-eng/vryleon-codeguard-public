@@ -23,6 +23,18 @@ Unlike surface-level linters that only flag syntax warnings or style issues, **V
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="./landing-page.png" alt="Vryleon CodeGuard Landing Page" width="48%" />
+  &nbsp;
+  <img src="./main-app.png" alt="Vryleon CodeGuard Main Interface" width="48%" />
+</p>
+
+| Landing Page & Active Protection | Main Audit Interface (`Remark Skill Engine`) |
+| :--- | :--- |
+| Clean overview with `Active Protection`, `Leak Filtered` status, and multilingual toggle (`EN` / `ID`). | Interactive forensic workspace ready to dissect bugs, build architecture, and audit security. |
+
 ## Core Capabilities & Functions
 
 | Capability | Technical Function | Why It Matters |
