@@ -26,7 +26,7 @@ Unlike surface-level linters that only flag syntax warnings or style issues, **V
 ## Screenshots
 
 <p align="center">
-  <img src="./landing-page.png" alt="Vryleon CodeGuard Landing Page" width="48%" />
+<img src="./IMG_1234.JPG" alt="Vryleon CodeGuard Landing Page" width="48%" />
   &nbsp;
   <img src="./main-app.png" alt="Vryleon CodeGuard Main Interface" width="48%" />
 </p>
